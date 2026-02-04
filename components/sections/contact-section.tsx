@@ -129,7 +129,6 @@ export function ContactSection() {
               { name: 'TikTok', icon: Music2, href: 'https://www.tiktok.com/@starcenter6?_t=ZS-90s4MinusnB&_r=1', color: 'hover:bg-purple-500/20 hover:border-purple-500/50', iconColor: 'text-purple-500' },
               { name: 'X (Twitter)', icon: () => <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>, href: 'https://x.com/StarCenter50?t=UTRO8WEe4chyLfl1Cw8zpQ&s=09', color: 'hover:bg-gray-500/20 hover:border-gray-500/50', iconColor: 'text-gray-400' },
               { name: 'موقع الخرائط', icon: MapPinIcon, href: 'https://maps.app.goo.gl/aPw6cTYzaeA8F8Mj8', color: 'hover:bg-red-500/20 hover:border-red-500/50', iconColor: 'text-red-500' },
-              { name: 'موقع التسوق', icon: ShoppingCart, href: 'https://mytopcard.com/najm12', color: 'hover:bg-orange-500/20 hover:border-orange-500/50', iconColor: 'text-orange-500' },
             ].map((social) => {
               const IconComponent = social.icon
               return (
